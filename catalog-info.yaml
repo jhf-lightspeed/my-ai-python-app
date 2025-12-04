@@ -1,0 +1,21 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-ai-python-app
+  description: A Python web application displaying data from public APIs
+  tags:
+    - python
+    - docker
+    - github-actions
+    - flask
+    - web
+  annotations:
+    github.com/project-slug: jhf-lightspeed/my-ai-python-app
+    quay.io/repository-slug: quay.io/jfalkner1/app
+    devspaces.io/open-url: '#https://github.com/jhf-lightspeed/my-ai-python-app'
+spec:
+  type: service
+  lifecycle: production
+  owner: platform-team
+  system: ai-platform
+
